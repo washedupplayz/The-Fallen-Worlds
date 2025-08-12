@@ -1,0 +1,2462 @@
+{
+  "minecraft": {
+    "version": "1.20.1",
+    "modLoaders": [
+      {
+        "id": "forge-47.4.0",
+        "primary": true
+      }
+    ]
+  },
+  "manifestType": "minecraftModpack",
+  "overrides": "overrides",
+  "manifestVersion": 1,
+  "version": "1.0.2",
+  "author": "washedupplayz",
+  "name": "The Fallen Worlds",
+  "files": [
+    {
+      "projectID": 32274,
+      "fileID": 5789363,
+      "required": true,
+      "__meta": {
+        "name": "JourneyMap"
+      }
+    },
+    {
+      "projectID": 60089,
+      "fileID": 5338457,
+      "required": true,
+      "__meta": {
+        "name": "Mouse Tweaks"
+      }
+    },
+    {
+      "projectID": 71738,
+      "fileID": 5934222,
+      "required": true,
+      "__meta": {
+        "name": "ShetiPhianCore",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 74072,
+      "fileID": 6777068,
+      "required": true,
+      "__meta": {
+        "name": "Tinkers Construct",
+        "dependencies": [
+          74924
+        ]
+      }
+    },
+    {
+      "projectID": 74924,
+      "fileID": 6819217,
+      "required": true,
+      "__meta": {
+        "name": "Mantle",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 223794,
+      "fileID": 6852919,
+      "required": true,
+      "__meta": {
+        "name": "Applied Energistics 2",
+        "dependencies": [
+          1173950
+        ]
+      }
+    },
+    {
+      "projectID": 225643,
+      "fileID": 6870713,
+      "required": true,
+      "__meta": {
+        "name": "Botania",
+        "dependencies": [
+          306770,
+          309927
+        ]
+      }
+    },
+    {
+      "projectID": 225738,
+      "fileID": 6860192,
+      "required": true,
+      "__meta": {
+        "name": "MmmMmmMmmMmm (Target Dummy)",
+        "dependencies": [
+          499980
+        ]
+      }
+    },
+    {
+      "projectID": 227639,
+      "fileID": 5468648,
+      "required": true,
+      "__meta": {
+        "name": "The Twilight Forest"
+      }
+    },
+    {
+      "projectID": 228525,
+      "fileID": 5423987,
+      "required": true,
+      "__meta": {
+        "name": "Bookshelf",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 231951,
+      "fileID": 6206989,
+      "required": true,
+      "__meta": {
+        "name": "Immersive Engineering"
+      }
+    },
+    {
+      "projectID": 232131,
+      "fileID": 6804680,
+      "required": true,
+      "__meta": {
+        "name": "Default Options",
+        "dependencies": [
+          531761
+        ]
+      }
+    },
+    {
+      "projectID": 233342,
+      "fileID": 4961775,
+      "required": true,
+      "__meta": {
+        "name": "Fairy Lights"
+      }
+    },
+    {
+      "projectID": 238086,
+      "fileID": 5853326,
+      "required": true,
+      "__meta": {
+        "name": "KubeJS",
+        "dependencies": [
+          416294,
+          419699
+        ]
+      }
+    },
+    {
+      "projectID": 238222,
+      "fileID": 6600311,
+      "required": true,
+      "__meta": {
+        "name": "Just Enough Items (JEI)",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 240630,
+      "fileID": 5057220,
+      "required": true,
+      "__meta": {
+        "name": "Just Enough Resources (JER)"
+      }
+    },
+    {
+      "projectID": 240633,
+      "fileID": 5979609,
+      "required": true,
+      "__meta": {
+        "name": "Inventory Sorter"
+      }
+    },
+    {
+      "projectID": 241319,
+      "fileID": 6816864,
+      "required": true,
+      "__meta": {
+        "name": "Reliquary Reincarnations"
+      }
+    },
+    {
+      "projectID": 242269,
+      "fileID": 4703067,
+      "required": true,
+      "__meta": {
+        "name": "Ender Crop"
+      }
+    },
+    {
+      "projectID": 244786,
+      "fileID": 4859170,
+      "required": true,
+      "__meta": {
+        "name": "Platforms",
+        "dependencies": [
+          71738
+        ]
+      }
+    },
+    {
+      "projectID": 245755,
+      "fileID": 6856603,
+      "required": true,
+      "__meta": {
+        "name": "Waystones",
+        "dependencies": [
+          531761
+        ]
+      }
+    },
+    {
+      "projectID": 248020,
+      "fileID": 5234697,
+      "required": true,
+      "__meta": {
+        "name": "Flux Networks"
+      }
+    },
+    {
+      "projectID": 248787,
+      "fileID": 4770828,
+      "required": true,
+      "__meta": {
+        "name": "AppleSkin"
+      }
+    },
+    {
+      "projectID": 250419,
+      "fileID": 5855251,
+      "required": true,
+      "__meta": {
+        "name": "Enchantment Descriptions",
+        "dependencies": [
+          228525
+        ]
+      }
+    },
+    {
+      "projectID": 250832,
+      "fileID": 6602224,
+      "required": true,
+      "__meta": {
+        "name": "OpenBlocks Elevator"
+      }
+    },
+    {
+      "projectID": 251407,
+      "fileID": 6778900,
+      "required": true,
+      "__meta": {
+        "name": "Client Tweaks",
+        "dependencies": [
+          531761
+        ]
+      }
+    },
+    {
+      "projectID": 252848,
+      "fileID": 4712189,
+      "required": true,
+      "__meta": {
+        "name": "Nature's Compass"
+      }
+    },
+    {
+      "projectID": 254268,
+      "fileID": 5849456,
+      "required": true,
+      "__meta": {
+        "name": "Torchmaster"
+      }
+    },
+    {
+      "projectID": 254284,
+      "fileID": 6570130,
+      "required": true,
+      "__meta": {
+        "name": "AmbientSounds 6",
+        "dependencies": [
+          257814
+        ]
+      }
+    },
+    {
+      "projectID": 256717,
+      "fileID": 5278538,
+      "required": true,
+      "__meta": {
+        "name": "Clumps"
+      }
+    },
+    {
+      "projectID": 257356,
+      "fileID": 6677541,
+      "required": true,
+      "__meta": {
+        "name": "In Control!"
+      }
+    },
+    {
+      "projectID": 257814,
+      "fileID": 6383884,
+      "required": true,
+      "__meta": {
+        "name": "CreativeCore",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 260262,
+      "fileID": 5929061,
+      "required": true,
+      "__meta": {
+        "name": "Tool Belt"
+      }
+    },
+    {
+      "projectID": 261251,
+      "fileID": 5969233,
+      "required": true,
+      "__meta": {
+        "name": "Bad Wither No Cookie - Reloaded"
+      }
+    },
+    {
+      "projectID": 261725,
+      "fileID": 5043628,
+      "required": true,
+      "__meta": {
+        "name": "ItemZoom"
+      }
+    },
+    {
+      "projectID": 274259,
+      "fileID": 4882500,
+      "required": true,
+      "__meta": {
+        "name": "Carry On"
+      }
+    },
+    {
+      "projectID": 276951,
+      "fileID": 5503516,
+      "required": true,
+      "__meta": {
+        "name": "Comforts (Fabric/Forge/Quilt)"
+      }
+    },
+    {
+      "projectID": 280510,
+      "fileID": 4911084,
+      "required": true,
+      "__meta": {
+        "name": "AttributeFix"
+      }
+    },
+    {
+      "projectID": 286703,
+      "fileID": 6820656,
+      "required": true,
+      "__meta": {
+        "name": "Immersive Vehicles (Formerly Transport Simulator)",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 289412,
+      "fileID": 6829212,
+      "required": true,
+      "__meta": {
+        "name": "FTB Quests (Forge)",
+        "dependencies": [
+          419699,
+          404465,
+          404468
+        ]
+      }
+    },
+    {
+      "projectID": 291509,
+      "fileID": 6157658,
+      "required": true,
+      "__meta": {
+        "name": "The Endergetic Expansion",
+        "dependencies": [
+          382216
+        ]
+      }
+    },
+    {
+      "projectID": 306770,
+      "fileID": 6164575,
+      "required": true,
+      "__meta": {
+        "name": "Patchouli",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 308989,
+      "fileID": 5281700,
+      "required": true,
+      "__meta": {
+        "name": "Caelus API",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 309674,
+      "fileID": 4838266,
+      "required": true,
+      "__meta": {
+        "name": "Item Filters",
+        "dependencies": [
+          419699
+        ]
+      }
+    },
+    {
+      "projectID": 309927,
+      "fileID": 6418456,
+      "required": true,
+      "__meta": {
+        "name": "Curios API (Forge/NeoForge)",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 312353,
+      "fileID": 6399828,
+      "required": true,
+      "__meta": {
+        "name": "Artifacts",
+        "dependencies": [
+          309927,
+          348521,
+          419699
+        ]
+      }
+    },
+    {
+      "projectID": 314002,
+      "fileID": 4631133,
+      "required": true,
+      "__meta": {
+        "name": "Overloaded Armor Bar"
+      }
+    },
+    {
+      "projectID": 314906,
+      "fileID": 6431735,
+      "required": true,
+      "__meta": {
+        "name": "FTB Chunks (Forge)",
+        "dependencies": [
+          404465,
+          419699,
+          404468
+        ]
+      }
+    },
+    {
+      "projectID": 317134,
+      "fileID": 6634578,
+      "required": true,
+      "__meta": {
+        "name": "Global Packs"
+      }
+    },
+    {
+      "projectID": 317716,
+      "fileID": 5778734,
+      "required": true,
+      "__meta": {
+        "name": "Elytra Slot",
+        "dependencies": [
+          308989,
+          309927
+        ]
+      }
+    },
+    {
+      "projectID": 324717,
+      "fileID": 6855440,
+      "required": true,
+      "__meta": {
+        "name": "Jade 🔍"
+      }
+    },
+    {
+      "projectID": 326652,
+      "fileID": 5470032,
+      "required": true,
+      "__meta": {
+        "name": "Cupboard",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 327554,
+      "fileID": 4711850,
+      "required": true,
+      "__meta": {
+        "name": "Simple Farming"
+      }
+    },
+    {
+      "projectID": 328085,
+      "fileID": 6641603,
+      "required": true,
+      "__meta": {
+        "name": "Create"
+      }
+    },
+    {
+      "projectID": 331936,
+      "fileID": 6702068,
+      "required": true,
+      "__meta": {
+        "name": "Citadel"
+      }
+    },
+    {
+      "projectID": 335493,
+      "fileID": 6662027,
+      "required": true,
+      "__meta": {
+        "name": "Dynamic FPS"
+      }
+    },
+    {
+      "projectID": 348521,
+      "fileID": 5729105,
+      "required": true,
+      "__meta": {
+        "name": "Cloth Config API (Fabric/Forge/NeoForge)",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 351725,
+      "fileID": 6528751,
+      "required": true,
+      "__meta": {
+        "name": "Macaw's Bridges"
+      }
+    },
+    {
+      "projectID": 352039,
+      "fileID": 6494466,
+      "required": true,
+      "__meta": {
+        "name": "Macaw's Roofs"
+      }
+    },
+    {
+      "projectID": 353942,
+      "fileID": 6751711,
+      "required": true,
+      "__meta": {
+        "name": "Snow Under Trees"
+      }
+    },
+    {
+      "projectID": 357497,
+      "fileID": 6737998,
+      "required": true,
+      "__meta": {
+        "name": "[Immersive Vehicles/IV/MTS] VEB Automobilwerke Schwikau Military/Civilian Tanks, Helicopters, Planes, and more!",
+        "dependencies": [
+          286703,
+          422073
+        ]
+      }
+    },
+    {
+      "projectID": 359540,
+      "fileID": 5589873,
+      "required": true,
+      "__meta": {
+        "name": "Macaw's Furniture"
+      }
+    },
+    {
+      "projectID": 360203,
+      "fileID": 6793945,
+      "required": true,
+      "__meta": {
+        "name": "Guard Villagers"
+      }
+    },
+    {
+      "projectID": 361276,
+      "fileID": 6330326,
+      "required": true,
+      "__meta": {
+        "name": "Lootr (Forge & NeoForge)"
+      }
+    },
+    {
+      "projectID": 363569,
+      "fileID": 6732754,
+      "required": true,
+      "__meta": {
+        "name": "Macaw's Windows"
+      }
+    },
+    {
+      "projectID": 363703,
+      "fileID": 4802505,
+      "required": true,
+      "__meta": {
+        "name": "Goblin Traders",
+        "dependencies": [
+          549225
+        ]
+      }
+    },
+    {
+      "projectID": 367706,
+      "fileID": 6785137,
+      "required": true,
+      "__meta": {
+        "name": "FancyMenu",
+        "explicit": false,
+        "dependencies": [
+          410295,
+          938643
+        ]
+      }
+    },
+    {
+      "projectID": 378646,
+      "fileID": 6146379,
+      "required": true,
+      "__meta": {
+        "name": "Macaw's Doors"
+      }
+    },
+    {
+      "projectID": 379232,
+      "fileID": 6865509,
+      "required": true,
+      "__meta": {
+        "name": "Tesseract",
+        "dependencies": [
+          438332,
+          454372
+        ]
+      }
+    },
+    {
+      "projectID": 379849,
+      "fileID": 5182632,
+      "required": true,
+      "__meta": {
+        "name": "The Undergarden"
+      }
+    },
+    {
+      "projectID": 382216,
+      "fileID": 6408581,
+      "required": true,
+      "__meta": {
+        "name": "Blueprint",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 386134,
+      "fileID": 6700666,
+      "required": true,
+      "__meta": {
+        "name": "FTB Ultimine (Forge)",
+        "dependencies": [
+          419699,
+          404465
+        ]
+      }
+    },
+    {
+      "projectID": 388172,
+      "fileID": 6789487,
+      "required": true,
+      "__meta": {
+        "name": "GeckoLib",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 388800,
+      "fileID": 6450982,
+      "required": true,
+      "__meta": {
+        "name": "Polymorph (Fabric/Forge/Quilt)"
+      }
+    },
+    {
+      "projectID": 391382,
+      "fileID": 5376428,
+      "required": true,
+      "__meta": {
+        "name": "More Overlays Updated"
+      }
+    },
+    {
+      "projectID": 394535,
+      "fileID": 4712179,
+      "required": true,
+      "__meta": {
+        "name": "Trash Cans",
+        "dependencies": [
+          438332,
+          454372
+        ]
+      }
+    },
+    {
+      "projectID": 400514,
+      "fileID": 6831415,
+      "required": true,
+      "__meta": {
+        "name": "Easy Villagers"
+      }
+    },
+    {
+      "projectID": 400933,
+      "fileID": 5977657,
+      "required": true,
+      "__meta": {
+        "name": "Macaw's Trapdoors"
+      }
+    },
+    {
+      "projectID": 403422,
+      "fileID": 4632460,
+      "required": true,
+      "__meta": {
+        "name": "Emotecraft (Forge)",
+        "dependencies": [
+          658587
+        ]
+      }
+    },
+    {
+      "projectID": 404465,
+      "fileID": 6807424,
+      "required": true,
+      "__meta": {
+        "name": "FTB Library (Forge)",
+        "explicit": false,
+        "dependencies": [
+          419699
+        ]
+      }
+    },
+    {
+      "projectID": 404468,
+      "fileID": 6130786,
+      "required": true,
+      "__meta": {
+        "name": "FTB Teams (Forge)",
+        "explicit": false,
+        "dependencies": [
+          404465,
+          419699
+        ]
+      }
+    },
+    {
+      "projectID": 408707,
+      "fileID": 6822198,
+      "required": true,
+      "__meta": {
+        "name": "The Box of Horrors [Forge]",
+        "dependencies": [
+          658587,
+          388172,
+          1289564
+        ]
+      }
+    },
+    {
+      "projectID": 410295,
+      "fileID": 5028413,
+      "required": true,
+      "__meta": {
+        "name": "Konkrete [Forge/NeoForge]",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 410811,
+      "fileID": 6555287,
+      "required": true,
+      "__meta": {
+        "name": "FTB Essentials (Forge & Fabric)",
+        "dependencies": [
+          404465
+        ]
+      }
+    },
+    {
+      "projectID": 411045,
+      "fileID": 4578649,
+      "required": true,
+      "__meta": {
+        "name": "Get It Together, Drops!"
+      }
+    },
+    {
+      "projectID": 411816,
+      "fileID": 6736722,
+      "required": true,
+      "__meta": {
+        "name": "Simple Discord RPC",
+        "dependencies": [
+          867099
+        ]
+      }
+    },
+    {
+      "projectID": 412082,
+      "fileID": 6749363,
+      "required": true,
+      "__meta": {
+        "name": "Supplementaries",
+        "dependencies": [
+          499980
+        ]
+      }
+    },
+    {
+      "projectID": 416294,
+      "fileID": 6186971,
+      "required": true,
+      "__meta": {
+        "name": "Rhino",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 419699,
+      "fileID": 5137938,
+      "required": true,
+      "__meta": {
+        "name": "Architectury API",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 421850,
+      "fileID": 5769971,
+      "required": true,
+      "__meta": {
+        "name": "YUNG's API (Forge/NeoForge)",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 422073,
+      "fileID": 6738243,
+      "required": true,
+      "__meta": {
+        "name": "[Immersive Vehicles] IAV Parts pack",
+        "explicit": false,
+        "dependencies": [
+          286703,
+          231951
+        ]
+      }
+    },
+    {
+      "projectID": 422301,
+      "fileID": 6869024,
+      "required": true,
+      "__meta": {
+        "name": "Sophisticated Backpacks",
+        "dependencies": [
+          618298
+        ]
+      }
+    },
+    {
+      "projectID": 426558,
+      "fileID": 5698791,
+      "required": true,
+      "__meta": {
+        "name": "Alex's Mobs"
+      }
+    },
+    {
+      "projectID": 429235,
+      "fileID": 4810975,
+      "required": true,
+      "__meta": {
+        "name": "FerriteCore ((Neo)Forge)"
+      }
+    },
+    {
+      "projectID": 438116,
+      "fileID": 4848151,
+      "required": true,
+      "__meta": {
+        "name": "Macaw's Paintings"
+      }
+    },
+    {
+      "projectID": 438332,
+      "fileID": 4715408,
+      "required": true,
+      "__meta": {
+        "name": "SuperMartijn642's Config Lib",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 438447,
+      "fileID": 6318263,
+      "required": true,
+      "__meta": {
+        "name": "Enhanced Celestials - Blood, Blue, & Harvest (Super) Moons",
+        "dependencies": [
+          1203668,
+          693313
+        ]
+      }
+    },
+    {
+      "projectID": 442354,
+      "fileID": 6598273,
+      "required": true,
+      "__meta": {
+        "name": "Not Enough Crashes (Forge)"
+      }
+    },
+    {
+      "projectID": 442508,
+      "fileID": 4983862,
+      "required": true,
+      "__meta": {
+        "name": "When Dungeons Arise - Forge!"
+      }
+    },
+    {
+      "projectID": 445274,
+      "fileID": 6376192,
+      "required": true,
+      "__meta": {
+        "name": "Relics",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 449655,
+      "fileID": 4605319,
+      "required": true,
+      "__meta": {
+        "name": "Void Totem (Forge)"
+      }
+    },
+    {
+      "projectID": 453925,
+      "fileID": 6363155,
+      "required": true,
+      "__meta": {
+        "name": "Macaw's Fences and Walls"
+      }
+    },
+    {
+      "projectID": 454372,
+      "fileID": 6034718,
+      "required": true,
+      "__meta": {
+        "name": "SuperMartijn642's Core Lib",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 456239,
+      "fileID": 4658750,
+      "required": true,
+      "__meta": {
+        "name": "Easy Magic",
+        "dependencies": [
+          495476
+        ]
+      }
+    },
+    {
+      "projectID": 456956,
+      "fileID": 5813138,
+      "required": true,
+      "__meta": {
+        "name": "Chipped",
+        "dependencies": [
+          570073,
+          841890
+        ]
+      }
+    },
+    {
+      "projectID": 458048,
+      "fileID": 5918173,
+      "required": true,
+      "__meta": {
+        "name": "Diagonal Fences",
+        "dependencies": [
+          495476
+        ]
+      }
+    },
+    {
+      "projectID": 459701,
+      "fileID": 4766090,
+      "required": true,
+      "__meta": {
+        "name": "Catalogue"
+      }
+    },
+    {
+      "projectID": 463155,
+      "fileID": 6241090,
+      "required": true,
+      "__meta": {
+        "name": "Falling Leaves (NeoForge/Forge)"
+      }
+    },
+    {
+      "projectID": 463826,
+      "fileID": 5254550,
+      "required": true,
+      "__meta": {
+        "name": "Atlas Lib",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 465109,
+      "fileID": 6858532,
+      "required": true,
+      "__meta": {
+        "name": "InsaneLib",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 465575,
+      "fileID": 4769083,
+      "required": true,
+      "__meta": {
+        "name": "YUNG's Better Strongholds (Forge/NeoForge)",
+        "dependencies": [
+          421850
+        ]
+      }
+    },
+    {
+      "projectID": 479710,
+      "fileID": 6850475,
+      "required": true,
+      "__meta": {
+        "name": "THE UNDEAD REVAMPED",
+        "dependencies": [
+          388172
+        ]
+      }
+    },
+    {
+      "projectID": 482378,
+      "fileID": 6831668,
+      "required": true,
+      "__meta": {
+        "name": "ParCool! ~ Minecraft Parkour ~"
+      }
+    },
+    {
+      "projectID": 485245,
+      "fileID": 6293573,
+      "required": true,
+      "__meta": {
+        "name": "Modern World Creation",
+        "dependencies": [
+          410295
+        ]
+      }
+    },
+    {
+      "projectID": 485779,
+      "fileID": 6718502,
+      "required": true,
+      "__meta": {
+        "name": "The Hordes",
+        "dependencies": [
+          463826
+        ]
+      }
+    },
+    {
+      "projectID": 492574,
+      "fileID": 4580511,
+      "required": true,
+      "__meta": {
+        "name": "My Server Is Compatible"
+      }
+    },
+    {
+      "projectID": 493280,
+      "fileID": 4951434,
+      "required": true,
+      "__meta": {
+        "name": "Lucent"
+      }
+    },
+    {
+      "projectID": 495476,
+      "fileID": 6387081,
+      "required": true,
+      "__meta": {
+        "name": "Puzzles Lib",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 495693,
+      "fileID": 5531397,
+      "required": true,
+      "__meta": {
+        "name": "Farsight [Forge/Neo]",
+        "dependencies": [
+          326652
+        ]
+      }
+    },
+    {
+      "projectID": 496520,
+      "fileID": 6270036,
+      "required": true,
+      "__meta": {
+        "name": "Horror Elements mod"
+      }
+    },
+    {
+      "projectID": 496698,
+      "fileID": 5035852,
+      "required": true,
+      "__meta": {
+        "name": "Castle in the Sky"
+      }
+    },
+    {
+      "projectID": 499980,
+      "fileID": 6846127,
+      "required": true,
+      "__meta": {
+        "name": "Moonlight Lib",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 500273,
+      "fileID": 6798189,
+      "required": true,
+      "__meta": {
+        "name": "Visual Workbench",
+        "dependencies": [
+          495476
+        ]
+      }
+    },
+    {
+      "projectID": 502372,
+      "fileID": 6502689,
+      "required": true,
+      "__meta": {
+        "name": "Macaw's Lights and Lamps"
+      }
+    },
+    {
+      "projectID": 510089,
+      "fileID": 5271360,
+      "required": true,
+      "__meta": {
+        "name": "YUNG's Better Dungeons (Forge/NeoForge)",
+        "dependencies": [
+          421850
+        ]
+      }
+    },
+    {
+      "projectID": 511040,
+      "fileID": 6833215,
+      "required": true,
+      "__meta": {
+        "name": "Durability Tooltip",
+        "dependencies": [
+          438332
+        ]
+      }
+    },
+    {
+      "projectID": 511770,
+      "fileID": 6412211,
+      "required": true,
+      "__meta": {
+        "name": "Drippy Loading Screen",
+        "dependencies": [
+          410295,
+          367706
+        ]
+      }
+    },
+    {
+      "projectID": 520110,
+      "fileID": 5838149,
+      "required": true,
+      "__meta": {
+        "name": "Iceberg [Neo/Forge]",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 525447,
+      "fileID": 5510356,
+      "required": true,
+      "__meta": {
+        "name": "JourneyMap Integration",
+        "dependencies": [
+          32274
+        ]
+      }
+    },
+    {
+      "projectID": 531188,
+      "fileID": 5114579,
+      "required": true,
+      "__meta": {
+        "name": "The Graveyard (FORGE/NEOFORGE)",
+        "dependencies": [
+          388172
+        ]
+      }
+    },
+    {
+      "projectID": 531761,
+      "fileID": 6841886,
+      "required": true,
+      "__meta": {
+        "name": "Balm",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 532127,
+      "fileID": 4662781,
+      "required": true,
+      "__meta": {
+        "name": "Legendary Tooltips [Neo/Forge]",
+        "dependencies": [
+          638111,
+          520110
+        ]
+      }
+    },
+    {
+      "projectID": 535489,
+      "fileID": 6809408,
+      "required": true,
+      "__meta": {
+        "name": "Sound Physics Remastered"
+      }
+    },
+    {
+      "projectID": 535960,
+      "fileID": 6396824,
+      "required": true,
+      "__meta": {
+        "name": "Macaw's Oh The Biomes You'll Go / We've Gone",
+        "dependencies": [
+          563928,
+          1070751,
+          1090999
+        ]
+      }
+    },
+    {
+      "projectID": 537533,
+      "fileID": 6831842,
+      "required": true,
+      "__meta": {
+        "name": "Ksyxis"
+      }
+    },
+    {
+      "projectID": 538214,
+      "fileID": 5118729,
+      "required": true,
+      "__meta": {
+        "name": "Handcrafted",
+        "dependencies": [
+          570073
+        ]
+      }
+    },
+    {
+      "projectID": 538529,
+      "fileID": 6757158,
+      "required": true,
+      "__meta": {
+        "name": "Sons Of Sins"
+      }
+    },
+    {
+      "projectID": 545467,
+      "fileID": 5401804,
+      "required": true,
+      "__meta": {
+        "name": "Sky Villages [Forge]"
+      }
+    },
+    {
+      "projectID": 549225,
+      "fileID": 6531428,
+      "required": true,
+      "__meta": {
+        "name": "Framework",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 550247,
+      "fileID": 5786325,
+      "required": true,
+      "__meta": {
+        "name": "Explorations"
+      }
+    },
+    {
+      "projectID": 551520,
+      "fileID": 5723247,
+      "required": true,
+      "__meta": {
+        "name": "Better Fps - Render Distance[Forge]",
+        "dependencies": [
+          326652
+        ]
+      }
+    },
+    {
+      "projectID": 551586,
+      "fileID": 6849032,
+      "required": true,
+      "__meta": {
+        "name": "L_Ender 's Cataclysm",
+        "dependencies": [
+          309927,
+          1001614
+        ]
+      }
+    },
+    {
+      "projectID": 551736,
+      "fileID": 6044481,
+      "required": true,
+      "__meta": {
+        "name": "Sodium/Embeddium Dynamic Lights",
+        "dependencies": [
+          1103431
+        ]
+      }
+    },
+    {
+      "projectID": 558998,
+      "fileID": 5286306,
+      "required": true,
+      "__meta": {
+        "name": "Rechiseled",
+        "dependencies": [
+          454372,
+          854949,
+          438332
+        ]
+      }
+    },
+    {
+      "projectID": 560542,
+      "fileID": 5256360,
+      "required": true,
+      "__meta": {
+        "name": "Ore Creeper"
+      }
+    },
+    {
+      "projectID": 561625,
+      "fileID": 5125710,
+      "required": true,
+      "__meta": {
+        "name": "Creeper Overhaul"
+      }
+    },
+    {
+      "projectID": 561885,
+      "fileID": 6290336,
+      "required": true,
+      "__meta": {
+        "name": "Just Zoom",
+        "dependencies": [
+          410295
+        ]
+      }
+    },
+    {
+      "projectID": 563928,
+      "fileID": 6290448,
+      "required": true,
+      "__meta": {
+        "name": "TerraBlender (Forge)",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 570073,
+      "fileID": 5659871,
+      "required": true,
+      "__meta": {
+        "name": "Resourceful Lib",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 574409,
+      "fileID": 5019620,
+      "required": true,
+      "__meta": {
+        "name": "Enderman Overhaul",
+        "dependencies": [
+          570073,
+          388172,
+          714059
+        ]
+      }
+    },
+    {
+      "projectID": 580681,
+      "fileID": 6851704,
+      "required": true,
+      "__meta": {
+        "name": "Immersive Armors [Fabric/Forge]"
+      }
+    },
+    {
+      "projectID": 581495,
+      "fileID": 6020952,
+      "required": true,
+      "__meta": {
+        "name": "Oculus"
+      }
+    },
+    {
+      "projectID": 582327,
+      "fileID": 6296598,
+      "required": true,
+      "__meta": {
+        "name": "Server Performance - Smooth Chunk Save[Forge/Fabric]"
+      }
+    },
+    {
+      "projectID": 583345,
+      "fileID": 6274674,
+      "required": true,
+      "__meta": {
+        "name": "Jade Addons (Neo/Forge)",
+        "dependencies": [
+          324717
+        ]
+      }
+    },
+    {
+      "projectID": 586157,
+      "fileID": 5772681,
+      "required": true,
+      "__meta": {
+        "name": "Necronomicon API",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 591388,
+      "fileID": 5351562,
+      "required": true,
+      "__meta": {
+        "name": "Incendium"
+      }
+    },
+    {
+      "projectID": 594006,
+      "fileID": 5157055,
+      "required": true,
+      "__meta": {
+        "name": "Easy Shulker Boxes",
+        "dependencies": [
+          495476
+        ]
+      }
+    },
+    {
+      "projectID": 602059,
+      "fileID": 6354624,
+      "required": true,
+      "__meta": {
+        "name": "Friends&Foes (Forge/NeoForge)"
+      }
+    },
+    {
+      "projectID": 602171,
+      "fileID": 5968744,
+      "required": true,
+      "__meta": {
+        "name": "Harvest with ease",
+        "dependencies": [
+          968456
+        ]
+      }
+    },
+    {
+      "projectID": 610492,
+      "fileID": 6276829,
+      "required": true,
+      "__meta": {
+        "name": "Another Furniture"
+      }
+    },
+    {
+      "projectID": 618298,
+      "fileID": 6859221,
+      "required": true,
+      "__meta": {
+        "name": "Sophisticated Core",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 619320,
+      "fileID": 6869026,
+      "required": true,
+      "__meta": {
+        "name": "Sophisticated Storage",
+        "dependencies": [
+          618298
+        ]
+      }
+    },
+    {
+      "projectID": 623908,
+      "fileID": 6459777,
+      "required": true,
+      "__meta": {
+        "name": "ChoiceTheorem's Overhauled Village",
+        "dependencies": [
+          936015
+        ]
+      }
+    },
+    {
+      "projectID": 626761,
+      "fileID": 4923828,
+      "required": true,
+      "__meta": {
+        "name": "Towns and Towers",
+        "dependencies": [
+          856996
+        ]
+      }
+    },
+    {
+      "projectID": 629153,
+      "fileID": 6244135,
+      "required": true,
+      "__meta": {
+        "name": "Macaw's Paths and Pavings"
+      }
+    },
+    {
+      "projectID": 631401,
+      "fileID": 4769489,
+      "required": true,
+      "__meta": {
+        "name": "YUNG's Better Witch Huts (Forge/NeoForge)",
+        "dependencies": [
+          421850
+        ]
+      }
+    },
+    {
+      "projectID": 633252,
+      "fileID": 4781709,
+      "required": true,
+      "__meta": {
+        "name": "Beautify!"
+      }
+    },
+    {
+      "projectID": 636540,
+      "fileID": 5351581,
+      "required": true,
+      "__meta": {
+        "name": "Structory"
+      }
+    },
+    {
+      "projectID": 638111,
+      "fileID": 4650325,
+      "required": true,
+      "__meta": {
+        "name": "Prism [Neo/Forge]",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 639842,
+      "fileID": 5625757,
+      "required": true,
+      "__meta": {
+        "name": "Better Combat [Fabric & Forge]",
+        "dependencies": [
+          348521,
+          658587
+        ]
+      }
+    },
+    {
+      "projectID": 646906,
+      "fileID": 6777962,
+      "required": true,
+      "__meta": {
+        "name": "Shields+",
+        "dependencies": [
+          465109
+        ]
+      }
+    },
+    {
+      "projectID": 656977,
+      "fileID": 6647399,
+      "required": true,
+      "__meta": {
+        "name": "MVS - Moog's Voyager Structures"
+      }
+    },
+    {
+      "projectID": 658587,
+      "fileID": 4587214,
+      "required": true,
+      "__meta": {
+        "name": "playerAnimator",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 659011,
+      "fileID": 5906086,
+      "required": true,
+      "__meta": {
+        "name": "Deeper and Darker"
+      }
+    },
+    {
+      "projectID": 659887,
+      "fileID": 5639538,
+      "required": true,
+      "__meta": {
+        "name": "Simply Swords [Fabric & Forge]",
+        "dependencies": [
+          348521,
+          419699
+        ]
+      }
+    },
+    {
+      "projectID": 663658,
+      "fileID": 5326142,
+      "required": true,
+      "__meta": {
+        "name": "Do a Barrel Roll"
+      }
+    },
+    {
+      "projectID": 666014,
+      "fileID": 6742170,
+      "required": true,
+      "__meta": {
+        "name": "Immersive Aircraft [Fabric/Forge]"
+      }
+    },
+    {
+      "projectID": 670986,
+      "fileID": 5093785,
+      "required": true,
+      "__meta": {
+        "name": "Saturn"
+      }
+    },
+    {
+      "projectID": 678295,
+      "fileID": 6788610,
+      "required": true,
+      "__meta": {
+        "name": "Fungal Infection:Spore"
+      }
+    },
+    {
+      "projectID": 682566,
+      "fileID": 5242480,
+      "required": true,
+      "__meta": {
+        "name": "Armor Statues",
+        "dependencies": [
+          495476
+        ]
+      }
+    },
+    {
+      "projectID": 682567,
+      "fileID": 5156621,
+      "required": true,
+      "__meta": {
+        "name": "Easy Anvils",
+        "dependencies": [
+          495476
+        ]
+      }
+    },
+    {
+      "projectID": 686058,
+      "fileID": 4728359,
+      "required": true,
+      "__meta": {
+        "name": "Nyf's Spiders"
+      }
+    },
+    {
+      "projectID": 686435,
+      "fileID": 4613293,
+      "required": true,
+      "__meta": {
+        "name": "Leaves Be Gone",
+        "dependencies": [
+          495476
+        ]
+      }
+    },
+    {
+      "projectID": 686437,
+      "fileID": 6833957,
+      "required": true,
+      "__meta": {
+        "name": "Born in Chaos",
+        "dependencies": [
+          388172
+        ]
+      }
+    },
+    {
+      "projectID": 686911,
+      "fileID": 6745706,
+      "required": true,
+      "__meta": {
+        "name": "ImmediatelyFast"
+      }
+    },
+    {
+      "projectID": 687118,
+      "fileID": 4614797,
+      "required": true,
+      "__meta": {
+        "name": "The Lost Castle [NeoForge/Fabric]"
+      }
+    },
+    {
+      "projectID": 689467,
+      "fileID": 6778805,
+      "required": true,
+      "__meta": {
+        "name": "Packet Fixer"
+      }
+    },
+    {
+      "projectID": 693313,
+      "fileID": 6616784,
+      "required": true,
+      "__meta": {
+        "name": "CorgiLib",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 698309,
+      "fileID": 5722938,
+      "required": true,
+      "__meta": {
+        "name": "Explorify – Dungeons & Structures"
+      }
+    },
+    {
+      "projectID": 704256,
+      "fileID": 4684840,
+      "required": true,
+      "__meta": {
+        "name": "Visuality: Reforged"
+      }
+    },
+    {
+      "projectID": 709416,
+      "fileID": 6627099,
+      "required": true,
+      "__meta": {
+        "name": "Tinkers' Levelling Addon"
+      }
+    },
+    {
+      "projectID": 714059,
+      "fileID": 6231176,
+      "required": true,
+      "__meta": {
+        "name": "Resourceful Config",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 729297,
+      "fileID": 4993069,
+      "required": true,
+      "__meta": {
+        "name": "Dense Ores - Abundant!"
+      }
+    },
+    {
+      "projectID": 790626,
+      "fileID": 6837713,
+      "required": true,
+      "__meta": {
+        "name": "ModernFix"
+      }
+    },
+    {
+      "projectID": 817651,
+      "fileID": 5193465,
+      "required": true,
+      "__meta": {
+        "name": "YUNG's Better Nether Fortresses (Forge/NeoForge)",
+        "dependencies": [
+          421850
+        ]
+      }
+    },
+    {
+      "projectID": 823106,
+      "fileID": 4906217,
+      "required": true,
+      "__meta": {
+        "name": "Blur (Forge)"
+      }
+    },
+    {
+      "projectID": 828331,
+      "fileID": 6517195,
+      "required": true,
+      "__meta": {
+        "name": "Gliders"
+      }
+    },
+    {
+      "projectID": 832882,
+      "fileID": 6732854,
+      "required": true,
+      "__meta": {
+        "name": "Structure Essentials[Forge/Fabric]",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 834329,
+      "fileID": 5955841,
+      "required": true,
+      "__meta": {
+        "name": "Trimmable Tools"
+      }
+    },
+    {
+      "projectID": 835861,
+      "fileID": 5479898,
+      "required": true,
+      "__meta": {
+        "name": "Item Obliterator (Modpack Utils Series)",
+        "dependencies": [
+          586157
+        ]
+      }
+    },
+    {
+      "projectID": 840788,
+      "fileID": 4917082,
+      "required": true,
+      "__meta": {
+        "name": "CullLessLeaves Reforged (Unofficial)"
+      }
+    },
+    {
+      "projectID": 841890,
+      "fileID": 5176879,
+      "required": true,
+      "__meta": {
+        "name": "Athena",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 849519,
+      "fileID": 6710382,
+      "required": true,
+      "__meta": {
+        "name": "e4mc"
+      }
+    },
+    {
+      "projectID": 852665,
+      "fileID": 5107399,
+      "required": true,
+      "__meta": {
+        "name": "Mutant Monsters",
+        "dependencies": [
+          495476
+        ]
+      }
+    },
+    {
+      "projectID": 853794,
+      "fileID": 5206484,
+      "required": true,
+      "__meta": {
+        "name": "Dungeons and Taverns",
+        "dependencies": [
+          832882
+        ]
+      }
+    },
+    {
+      "projectID": 854949,
+      "fileID": 6826826,
+      "required": true,
+      "__meta": {
+        "name": "Fusion (Connected Textures)"
+      }
+    },
+    {
+      "projectID": 856996,
+      "fileID": 5869180,
+      "required": true,
+      "__meta": {
+        "name": "Cristel Lib",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 858542,
+      "fileID": 5284015,
+      "required": true,
+      "__meta": {
+        "name": "Searchables"
+      }
+    },
+    {
+      "projectID": 858703,
+      "fileID": 5249516,
+      "required": true,
+      "__meta": {
+        "name": "Azure Paxels"
+      }
+    },
+    {
+      "projectID": 859365,
+      "fileID": 6353903,
+      "required": true,
+      "__meta": {
+        "name": "Towers of the Wild Modded"
+      }
+    },
+    {
+      "projectID": 867099,
+      "fileID": 6534762,
+      "required": true,
+      "__meta": {
+        "name": "CraterLib",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 873866,
+      "fileID": 5215549,
+      "required": true,
+      "__meta": {
+        "name": "Golden Foods!",
+        "dependencies": [
+          968432
+        ]
+      }
+    },
+    {
+      "projectID": 889915,
+      "fileID": 6402486,
+      "required": true,
+      "__meta": {
+        "name": "FTB XMod Compat",
+        "dependencies": [
+          419699,
+          404465
+        ]
+      }
+    },
+    {
+      "projectID": 892382,
+      "fileID": 5847887,
+      "required": true,
+      "__meta": {
+        "name": "MES - Moog's End Structures"
+      }
+    },
+    {
+      "projectID": 896591,
+      "fileID": 4728250,
+      "required": true,
+      "__meta": {
+        "name": "SerializationIsBad"
+      }
+    },
+    {
+      "projectID": 896746,
+      "fileID": 6874206,
+      "required": true,
+      "__meta": {
+        "name": "Amendments",
+        "dependencies": [
+          499980
+        ]
+      }
+    },
+    {
+      "projectID": 897116,
+      "fileID": 6623931,
+      "required": true,
+      "__meta": {
+        "name": "MrCrayfish's Furniture Mod: Refurbished",
+        "dependencies": [
+          549225
+        ]
+      }
+    },
+    {
+      "projectID": 901344,
+      "fileID": 5193815,
+      "required": true,
+      "__meta": {
+        "name": "YUNG's Better End Island (Forge/NeoForge)",
+        "dependencies": [
+          421850
+        ]
+      }
+    },
+    {
+      "projectID": 904471,
+      "fileID": 6744792,
+      "required": true,
+      "__meta": {
+        "name": "Immersive Melodies [Fabric/Forge]"
+      }
+    },
+    {
+      "projectID": 908741,
+      "fileID": 5681725,
+      "required": true,
+      "__meta": {
+        "name": "Embeddium",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 912266,
+      "fileID": 5065775,
+      "required": true,
+      "__meta": {
+        "name": "Just Enough Beacons Reforged [Forge | Fabric | NeoForge]",
+        "dependencies": [
+          955605,
+          238222
+        ]
+      }
+    },
+    {
+      "projectID": 915902,
+      "fileID": 6653766,
+      "required": true,
+      "__meta": {
+        "name": "Euphoria Patches"
+      }
+    },
+    {
+      "projectID": 916747,
+      "fileID": 6274623,
+      "required": true,
+      "__meta": {
+        "name": "OctoLib"
+      }
+    },
+    {
+      "projectID": 921066,
+      "fileID": 5065762,
+      "required": true,
+      "__meta": {
+        "name": "CERBON's Better Beacons [Forge | Fabric | NeoForge]",
+        "dependencies": [
+          955605,
+          348521
+        ]
+      }
+    },
+    {
+      "projectID": 921600,
+      "fileID": 6095880,
+      "required": true,
+      "__meta": {
+        "name": "EEEAB's Mobs"
+      }
+    },
+    {
+      "projectID": 924590,
+      "fileID": 6676759,
+      "required": true,
+      "__meta": {
+        "name": "Medieval Buildings - New Structures!"
+      }
+    },
+    {
+      "projectID": 930207,
+      "fileID": 5650506,
+      "required": true,
+      "__meta": {
+        "name": "Noisium"
+      }
+    },
+    {
+      "projectID": 930880,
+      "fileID": 5961735,
+      "required": true,
+      "__meta": {
+        "name": "Leawind's Third Person",
+        "dependencies": [
+          419699
+        ]
+      }
+    },
+    {
+      "projectID": 931925,
+      "fileID": 6615986,
+      "required": true,
+      "__meta": {
+        "name": "Chloride (Embeddium++/Sodium++)",
+        "dependencies": [
+          908741
+        ]
+      }
+    },
+    {
+      "projectID": 936015,
+      "fileID": 6742615,
+      "required": true,
+      "__meta": {
+        "name": "Lithostitched",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 938643,
+      "fileID": 5109692,
+      "required": true,
+      "__meta": {
+        "name": "Melody",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 952602,
+      "fileID": 6088255,
+      "required": true,
+      "__meta": {
+        "name": "Beyond Mines: Falling"
+      }
+    },
+    {
+      "projectID": 955605,
+      "fileID": 5050080,
+      "required": true,
+      "__meta": {
+        "name": "CERBON's API [Forge | Fabric | NeoForge]",
+        "explicit": false,
+        "dependencies": [
+          955605
+        ]
+      }
+    },
+    {
+      "projectID": 962544,
+      "fileID": 6608610,
+      "required": true,
+      "__meta": {
+        "name": "Oh The Trees You'll Grow",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 962591,
+      "fileID": 5055453,
+      "required": true,
+      "__meta": {
+        "name": "Fungal Infection: Spore More",
+        "dependencies": [
+          678295
+        ]
+      }
+    },
+    {
+      "projectID": 962647,
+      "fileID": 5035633,
+      "required": true,
+      "__meta": {
+        "name": "Potion Amulets"
+      }
+    },
+    {
+      "projectID": 967672,
+      "fileID": 6835837,
+      "required": true,
+      "__meta": {
+        "name": "Arthropod Phobia Expansions + Horror Bosses (Spiders, Arachnophobia)",
+        "dependencies": [
+          388172
+        ]
+      }
+    },
+    {
+      "projectID": 968432,
+      "fileID": 6544057,
+      "required": true,
+      "__meta": {
+        "name": "MonoLib",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 968456,
+      "fileID": 6089406,
+      "required": true,
+      "__meta": {
+        "name": "Cobweb",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 969422,
+      "fileID": 5918171,
+      "required": true,
+      "__meta": {
+        "name": "Diagonal Walls",
+        "dependencies": [
+          495476
+        ]
+      }
+    },
+    {
+      "projectID": 976478,
+      "fileID": 5755569,
+      "required": true,
+      "__meta": {
+        "name": "STRAYED FATES: Forsaken"
+      }
+    },
+    {
+      "projectID": 976817,
+      "fileID": 5270720,
+      "required": true,
+      "__meta": {
+        "name": "Medieval Buildings [End Edition]",
+        "dependencies": [
+          348521
+        ]
+      }
+    },
+    {
+      "projectID": 989611,
+      "fileID": 5196062,
+      "required": true,
+      "__meta": {
+        "name": "Royal Variations",
+        "dependencies": [
+          388172
+        ]
+      }
+    },
+    {
+      "projectID": 1000333,
+      "fileID": 6678454,
+      "required": true,
+      "__meta": {
+        "name": "SCP-096, The Shy Guy"
+      }
+    },
+    {
+      "projectID": 1001299,
+      "fileID": 6676286,
+      "required": true,
+      "__meta": {
+        "name": "The Knocker"
+      }
+    },
+    {
+      "projectID": 1001614,
+      "fileID": 5922047,
+      "required": true,
+      "__meta": {
+        "name": "Lionfish API",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 1007578,
+      "fileID": 6410784,
+      "required": true,
+      "__meta": {
+        "name": "Rechiseled: Chipped",
+        "dependencies": [
+          456956,
+          558998
+        ]
+      }
+    },
+    {
+      "projectID": 1028108,
+      "fileID": 6654541,
+      "required": true,
+      "__meta": {
+        "name": "[TaCZ] Timeless and Classics Zero"
+      }
+    },
+    {
+      "projectID": 1048696,
+      "fileID": 5528485,
+      "required": true,
+      "__meta": {
+        "name": "Enigmatic Graves Fork"
+      }
+    },
+    {
+      "projectID": 1070751,
+      "fileID": 6817611,
+      "required": true,
+      "__meta": {
+        "name": "Oh The Biomes We've Gone",
+        "explicit": false,
+        "dependencies": [
+          962544,
+          563928,
+          388172,
+          693313
+        ]
+      }
+    },
+    {
+      "projectID": 1090999,
+      "fileID": 6777889,
+      "required": true,
+      "__meta": {
+        "name": "AddonsLib",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 1100379,
+      "fileID": 5766971,
+      "required": true,
+      "__meta": {
+        "name": "Relics: Artifacts Compat",
+        "dependencies": [
+          312353,
+          445274
+        ]
+      }
+    },
+    {
+      "projectID": 1103431,
+      "fileID": 6100812,
+      "required": true,
+      "__meta": {
+        "name": "Sodium/Embeddium Options API",
+        "explicit": false,
+        "dependencies": [
+          908741
+        ]
+      }
+    },
+    {
+      "projectID": 1119394,
+      "fileID": 6155181,
+      "required": true,
+      "__meta": {
+        "name": "Macaw's Stairs"
+      }
+    },
+    {
+      "projectID": 1173950,
+      "fileID": 6679102,
+      "required": true,
+      "__meta": {
+        "name": "GuideME",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 1184217,
+      "fileID": 6109266,
+      "required": true,
+      "__meta": {
+        "name": "grappling hooks re-reforked"
+      }
+    },
+    {
+      "projectID": 1203668,
+      "fileID": 6507578,
+      "required": true,
+      "__meta": {
+        "name": "Data Anchor",
+        "explicit": false
+      }
+    },
+    {
+      "projectID": 1289564,
+      "fileID": 6668653,
+      "required": true,
+      "__meta": {
+        "name": "KuroLIB",
+        "explicit": false,
+        "dependencies": [
+          658587,
+          388172
+        ]
+      }
+    }
+  ]
+}
