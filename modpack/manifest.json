@@ -11,7 +11,7 @@
   "manifestType": "minecraftModpack",
   "overrides": "overrides",
   "manifestVersion": 1,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": "washedupplayz",
   "name": "The Fallen Worlds",
   "files": [
@@ -227,6 +227,17 @@
       "required": true,
       "__meta": {
         "name": "AppleSkin"
+      }
+    },
+    {
+      "projectID": 250398,
+      "fileID": 4646682,
+      "required": true,
+      "__meta": {
+        "name": "Controlling",
+        "dependencies": [
+          858542
+        ]
       }
     },
     {
@@ -2319,6 +2330,14 @@
       }
     },
     {
+      "projectID": 1001151,
+      "fileID": 6871858,
+      "required": true,
+      "__meta": {
+        "name": "Mini-boss Boss Bars"
+      }
+    },
+    {
       "projectID": 1001299,
       "fileID": 6676286,
       "required": true,
@@ -2388,6 +2407,14 @@
       }
     },
     {
+      "projectID": 1099143,
+      "fileID": 6583800,
+      "required": true,
+      "__meta": {
+        "name": "KeybindsPurger"
+      }
+    },
+    {
       "projectID": 1100379,
       "fileID": 5766971,
       "required": true,
@@ -2417,6 +2444,17 @@
       "required": true,
       "__meta": {
         "name": "Macaw's Stairs"
+      }
+    },
+    {
+      "projectID": 1132901,
+      "fileID": 6036025,
+      "required": true,
+      "__meta": {
+        "name": "ParCool+ / Compatibility Addon",
+        "dependencies": [
+          482378
+        ]
       }
     },
     {
